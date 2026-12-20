@@ -1,0 +1,915 @@
+/* =====================================================
+   RESET
+===================================================== */
+body {
+    background: #ffffff !important;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =====================================================
+   COLOR PALETTE
+
+   Dark Navy  : #0f172a
+   Gold       : #d4af37
+   Light Cream: #f8f6f0
+   White      : #ffffff
+===================================================== */
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 76px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #0f172a;
+
+    position: relative;
+    z-index: 10;
+}
+
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.logo-icon {
+    font-size: 27px;
+}
+
+
+/* Navigation */
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+}
+
+.navbar nav a {
+    position: relative;
+
+    color: #e5e7eb;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    padding: 8px 0;
+
+    transition: 0.3s ease;
+}
+
+
+/* Navigation hover */
+
+.navbar nav a:hover {
+    color: #d4af37;
+}
+
+
+/* Active navigation */
+
+.navbar nav a.active {
+    color: #d4af37;
+}
+
+
+/* Gold line under active link */
+
+.navbar nav a.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: #d4af37;
+}
+
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.hero {
+    min-height: 650px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 7%;
+
+    background-image: url("../images/hotel.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Dark overlay */
+
+.hero-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.58);
+}
+
+
+/* Hero content */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 720px;
+
+    color: #ffffff;
+}
+
+
+/* Small heading */
+
+.welcome-text {
+    color: #d4af37;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Main heading */
+
+.hero h1 {
+    font-size: 58px;
+
+    line-height: 1.12;
+
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+
+/* Description */
+
+.hero-description {
+    max-width: 620px;
+
+    color: #e5e7eb;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Primary */
+
+.primary-btn {
+    background: #d4af37;
+
+    color: #0f172a;
+
+    border: 2px solid #d4af37;
+}
+
+.primary-btn:hover {
+    background: #ffffff;
+
+    border-color: #ffffff;
+
+    transform: translateY(-3px);
+}
+
+
+/* Secondary */
+
+.secondary-btn {
+    background: transparent;
+
+    color: #ffffff;
+
+    border: 2px solid #ffffff;
+}
+
+.secondary-btn:hover {
+    background: #ffffff;
+
+    color: #0f172a;
+
+    transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   FEATURES SECTION
+===================================================== */
+
+.features {
+    padding: 90px 7%;
+
+    background: #f8f6f0;
+}
+
+
+/* Section heading */
+
+.section-heading {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: 0 auto 55px;
+}
+
+.section-heading p {
+    color: #b08d1e;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    color: #0f172a;
+
+    font-size: 38px;
+
+    line-height: 1.3;
+
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #64748b;
+
+    font-size: 16px;
+}
+
+
+/* Feature container */
+
+.feature-container {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+}
+
+
+/* Feature card */
+
+.feature-card {
+    background: #ffffff;
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    border-radius: 8px;
+
+    border: 1px solid #eee;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+
+/* Card hover */
+
+.feature-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+
+/* Feature icon */
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f8f6f0;
+
+    font-size: 32px;
+}
+
+
+/* Card title */
+
+.feature-card h3 {
+    color: #0f172a;
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+}
+
+
+/* Card description */
+
+.feature-card p {
+    color: #64748b;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   ABOUT PREVIEW
+===================================================== */
+
+.about-preview {
+    padding: 100px 7%;
+
+    background: #ffffff;
+}
+
+
+.about-content {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.4fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+/* About text */
+
+.about-text {
+    max-width: 650px;
+}
+
+
+.section-label {
+    color: #b08d1e;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+
+.about-text h2 {
+    color: #0f172a;
+
+    font-size: 40px;
+
+    line-height: 1.3;
+
+    margin-bottom: 22px;
+}
+
+
+.about-text p:not(.section-label) {
+    color: #64748b;
+
+    font-size: 16px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Discover button */
+
+.text-button {
+    display: inline-block;
+
+    margin-top: 10px;
+
+    color: #b08d1e;
+
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.text-button:hover {
+    color: #0f172a;
+}
+
+
+/* About box */
+
+.about-box {
+    min-height: 300px;
+
+    padding: 45px 35px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background: #0f172a;
+
+    color: #ffffff;
+
+    border-radius: 8px;
+
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.15);
+}
+
+
+.about-box-icon {
+    font-size: 55px;
+
+    margin-bottom: 20px;
+}
+
+
+.about-box h3 {
+    font-size: 27px;
+
+    line-height: 1.4;
+
+    margin-bottom: 15px;
+}
+
+
+.about-box p {
+    color: #cbd5e1;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   CALL TO ACTION
+===================================================== */
+
+.cta {
+    padding: 90px 7%;
+
+    text-align: center;
+
+    background: #0f172a;
+
+    color: #ffffff;
+}
+
+
+.cta-content {
+    max-width: 700px;
+
+    margin: auto;
+}
+
+
+.cta .section-label {
+    color: #d4af37;
+}
+
+
+.cta h2 {
+    font-size: 40px;
+
+    line-height: 1.3;
+
+    margin-bottom: 15px;
+}
+
+
+.cta p:not(.section-label) {
+    color: #cbd5e1;
+
+    font-size: 17px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background: #080f1f;
+
+    color: #ffffff;
+}
+
+
+.footer-content {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 60px 7%;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1.5fr;
+
+    gap: 50px;
+}
+
+
+/* Footer headings */
+
+.footer-column h3 {
+    font-size: 22px;
+
+    margin-bottom: 15px;
+}
+
+
+.footer-column h4 {
+    color: #d4af37;
+
+    font-size: 16px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Footer text */
+
+.footer-column p {
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+
+/* Footer links */
+
+.footer-column a {
+    display: block;
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+
+    transition: 0.3s ease;
+}
+
+
+.footer-column a:hover {
+    color: #d4af37;
+
+    padding-left: 4px;
+}
+
+
+/* Copyright */
+
+.copyright {
+    padding: 20px;
+
+    text-align: center;
+
+    border-top: 1px solid #1e293b;
+}
+
+
+.copyright p {
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+
+    .hero {
+        min-height: 600px;
+
+        padding: 70px 5%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+
+    .features {
+        padding: 75px 5%;
+    }
+
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .about-preview {
+        padding: 80px 5%;
+    }
+
+
+    .about-content {
+        gap: 45px;
+    }
+
+
+    .about-text h2 {
+        font-size: 34px;
+    }
+
+
+    .footer-content {
+        padding: 50px 5%;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+
+    .logo {
+        font-size: 22px;
+    }
+
+
+    .navbar nav {
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 8px 18px;
+    }
+
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 580px;
+
+        padding: 60px 25px;
+
+        background-position: center;
+    }
+
+
+    .welcome-text {
+        font-size: 12px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+
+    .hero-description {
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .btn {
+        padding: 12px 22px;
+    }
+
+
+    /* Features */
+
+    .features {
+        padding: 65px 25px;
+    }
+
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+
+    .feature-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    /* About */
+
+    .about-preview {
+        padding: 65px 25px;
+    }
+
+
+    .about-content {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+
+    .about-text h2 {
+        font-size: 30px;
+    }
+
+
+    .about-box {
+        min-height: 260px;
+    }
+
+
+    /* CTA */
+
+    .cta {
+        padding: 65px 25px;
+    }
+
+
+    .cta h2 {
+        font-size: 30px;
+    }
+
+
+    /* Footer */
+
+    .footer-content {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 45px 25px;
+    }
+
+}
